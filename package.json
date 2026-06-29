@@ -1,0 +1,17 @@
+{
+  "name": "proyecto-universidad-xyz",
+  "version": "1.0.0",
+  "description": "Orquestador raiz del proyecto universitario",
+  "main": "index.js",
+  "scripts": {
+    "start:estudiantes": "npm start --prefix microservicio-estudiantes",
+    "start:cursos": "npm start --prefix microservicio-cursos",
+    "start": "concurrently \"npm run start:estudiantes\" \"npm run start:cursos\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
